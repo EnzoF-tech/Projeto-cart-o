@@ -1,0 +1,28 @@
+.sobre-card {
+  max-width: 500px;
+  margin: 30px auto;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.icon-box {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.icon-box ion-icon {
+  font-size: 80px;
+  color: #3880ff;
+}
+
+h2 {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 10px 0;
+}
